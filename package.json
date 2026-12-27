@@ -1,6 +1,6 @@
 {
   "name": "picx",
-  "version": "3.1.0",
+  "version": "3.2.2",
   "private": false,
   "packageManager": "pnpm@11.18.0",
   "author": "XPoet <i@xpoet.cn>",
@@ -89,7 +89,7 @@
     "unplugin-vue-components": "32.1.0",
     "vite": "8.2.0",
     "vite-plugin-pwa": "1.3.0",
-    "vitest": "5.0.3",
+    "vitest": "4.1.10",
     "vue-tsc": "3.3.8"
   },
   "lint-staged": {
